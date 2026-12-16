@@ -1,9 +1,8 @@
 class Solution:
     def hasDuplicate(self, nums: List[int]) -> bool:
-        res = set()
+        seen = set()
         for num in nums:
-            if num in res:
+            if num in seen:
                 return True
-            else:
-                res.add(num)
+            seen.add(num)
         return False
